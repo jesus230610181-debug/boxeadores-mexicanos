@@ -1,0 +1,292 @@
+/* ==========================
+ESTILOS GENERALES
+========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+width:95%;
+max-width:1400px;
+margin:auto;
+font-family:Arial, Helvetica, sans-serif;
+background:#ececec;
+line-height:1.6;
+}
+
+/* ==========================
+HEADER
+========================== */
+
+header{
+background-image:url("https://images.unsplash.com/photo-1549719386-74dfcbf7dbed");
+background-size:cover;
+background-position:center;
+text-align:center;
+border:3px solid black;
+margin-top:10px;
+padding:30px;
+}
+
+header h1{
+color:white;
+font-size:60px;
+text-shadow:3px 3px 5px black;
+margin-bottom:10px;
+}
+
+header p{
+color:white;
+font-size:24px;
+text-shadow:2px 2px 5px black;
+margin-bottom:20px;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.imagen-principal{
+width:650px;
+max-width:90%;
+display:block;
+margin:20px auto;
+border-radius:15px;
+border:4px solid white;
+box-shadow:0 0 15px black;
+transition:0.4s;
+}
+
+.imagen-principal:hover{
+transform:scale(1.03);
+}
+
+/* ==========================
+MENÚ
+========================== */
+
+nav{
+margin-top:10px;
+background:#8b0000;
+text-align:center;
+padding:20px;
+border:2px solid black;
+}
+
+nav h2{
+color:white;
+margin-bottom:15px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+background:black;
+padding:12px 25px;
+margin:5px;
+border-radius:10px;
+display:inline-block;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+background:gold;
+color:black;
+transform:translateY(-3px);
+}
+
+/* ==========================
+SECCIONES
+========================== */
+
+section{
+background:white;
+margin-top:15px;
+padding:25px;
+border-radius:10px;
+border:2px solid #999;
+box-shadow:0 0 12px rgba(0,0,0,0.2);
+}
+
+section h2{
+color:#8b0000;
+margin-bottom:15px;
+text-align:center;
+}
+
+article{
+line-height:1.8;
+}
+
+article p{
+margin-bottom:15px;
+}
+
+/* ==========================
+IMÁGENES
+========================== */
+
+.imagen-canelo{
+width:350px;
+max-width:100%;
+display:block;
+margin:20px auto;
+border-radius:15px;
+border:4px solid gold;
+box-shadow:0 0 15px black;
+transition:0.4s;
+}
+
+.imagen-leyendas{
+width:500px;
+max-width:100%;
+display:block;
+margin:20px auto;
+border-radius:15px;
+border:4px solid #8b0000;
+box-shadow:0 0 15px black;
+transition:0.4s;
+}
+
+.imagen-canelo:hover,
+.imagen-leyendas:hover{
+transform:scale(1.03);
+}
+
+/* ==========================
+LISTAS
+========================== */
+
+ul{
+margin-left:30px;
+margin-top:15px;
+}
+
+li{
+margin-bottom:10px;
+}
+
+/* ==========================
+TABLA
+========================== */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+background:white;
+}
+
+table,
+th,
+td{
+border:1px solid black;
+}
+
+th{
+background:#8b0000;
+color:white;
+}
+
+th,
+td{
+padding:12px;
+text-align:center;
+}
+
+tr:hover
+
+/* ==========================
+NOTICIAS
+========================== */
+
+aside{
+background:white;
+margin-top:15px;
+padding:25px;
+border:2px solid gray;
+border-radius:10px;
+box-shadow:0 0 12px rgba(0,0,0,0.2);
+}
+
+aside h2{
+color:#8b0000;
+text-align:center;
+margin-bottom:20px;
+}
+
+aside article{
+margin-bottom:20px;
+}
+
+/* ==========================
+BOTÓN
+========================== */
+
+.boton{
+display:block;
+width:220px;
+margin:25px auto;
+text-align:center;
+background:#8b0000;
+color:white;
+text-decoration:none;
+padding:15px;
+border-radius:10px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.boton:hover{
+background:black;
+transform:scale(1.05);
+}
+
+/* ==========================
+FOOTER
+========================== */
+
+footer{
+margin-top:15px;
+background:#222;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+footer p{
+margin:5px;
+}
+
+/* ==========================
+RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+```
+header h1{
+    font-size:40px;
+}
+
+header p{
+    font-size:18px;
+}
+
+nav a{
+    display:block;
+    margin:8px auto;
+    width:220px;
+}
+
+.imagen-canelo,
+.imagen-leyendas,
+.imagen-principal{
+    width:95%;
+}
+```
+
+}
